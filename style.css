@@ -1,0 +1,99 @@
+body {
+   margin: 0;
+   padding: 0;
+}
+ 
+ .navbar {
+    background-color: #333;
+    padding: 20px 10px;
+    text-align: left;
+ }
+ .navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+ }
+ .navbar a:hover {
+    color: yellow;
+ }
+ main>img{
+  width: 90%;
+  height: 40%;
+  display: block;
+  margin: 0 auto;
+  margin-bottom: 20px;
+ 
+ }
+
+ h1 {
+    background-color: blanchedalmond;
+    width:600px min-content;
+    height: 50px min-content;
+    border-radius: 10px;
+    text-align: center;
+    font-size: bold;
+ }
+p{ 
+    margin-left: 20px;
+    padding: 10px 10px;
+   font-family: Arial, Helvetica, sans-serif;
+ }
+ img {
+  max-width: 100%;
+    height: 20%;
+  
+ }
+ .active {
+   background-color: #5f5d5d;
+   padding: 20px 10px;
+ }
+ h3 {
+   text-align: center;
+   font-size: bold;
+   text-decoration: underline brown;    
+ }
+ label {
+   margin-left:0px;
+ }
+ textarea {
+   margin-left:5px;
+ }
+ .over {
+   margin-left: 20px;
+ }
+ .checkbox {
+   margin-left: 20px;
+ }
+ form {
+   margin: 20px;
+ }
+ .submit {
+   background-color: green;
+   color: white;
+   border-radius: 10px; 
+   padding: 10px 20px;
+ }
+ .link{
+   text-decoration: none;
+   font-weight: bold;
+   color:green;
+ }
+ section>div>img{
+   width: 300px;
+   height: 250px;
+   margin: 10px 10px;
+   display: inline;
+ }
+ div{
+  display: inline-block;
+ }
+ .pro {
+  text-align: center;
+  text-decoration: underline green dotted 2px;
+ }
+ .back{
+
+  margin: 20px;
+  text-decoration: none;
+ }
